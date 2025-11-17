@@ -1,116 +1,158 @@
 <!doctype html>
 <html lang="ru">
 <head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <style>
-    body {
-      margin: 0;
-      font-family: Inter, system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
-      display: flex;
-      justify-content: center;
-      align-items: center;
-      min-height: 100vh;
-      background: #0b0e12;
-      color: #e6eef8;
-    }
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>HOVA — ссылки</title>
+<style>
+body {
+  margin: 0;
+  font-family: Inter, system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+  background: #000000;
+  color: #ffffff;
+}
 
-    .card {
-      background: #0f1720;
-      border-radius: 18px;
-      padding: 30px;
-      width: 100%;
-      max-width: 400px;
-      text-align: center;
-      box-shadow: 0 8px 30px rgba(0,0,0,0.2);
-    }
+.card {
+  background: #000000;
+  border-radius: 18px;
+  padding: 30px;
+  width: 100%;
+  max-width: 400px;
+  text-align: center;
+}
 
-    .avatar {
-      width: 96px;
-      height: 96px;
-      border-radius: 50%;
-      object-fit: cover;
-      margin: 0 auto 12px;
-      border: 3px solid rgba(255,255,255,0.1);
-    }
+.avatar {
+  width: 96px;
+  height: 96px;
+  border-radius: 50%;
+  object-fit: cover;
+  margin: 0 auto 12px;
+  border: 3px solid rgba(255,255,255,0.2);
+}
 
-    h1 {
-      margin: 6px 0 2px;
-      font-size: 22px;
-    }
+h1 {
+  margin: 6px 0 16px;
+  font-size: 22px;
+  color: #ffffff;
+}
 
-    p.bio {
-      margin: 0 0 16px;
-      font-size: 14px;
-      color: #9aa4b2;
-    }
+.links {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
 
-    .links {
-      display: flex;
-      flex-direction: column;
-      gap: 12px;
-      margin-top: 16px;
-    }
+.link {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 12px;
+  padding: 14px 20px;
+  border-radius: 50px;
+  text-decoration: none;
+  font-weight: 600;
+  font-size: 16px;
+  color: #000000;
+  background: linear-gradient(145deg, #ffffff, #dcdcdc);
+  box-shadow: 0 6px 0 #999, 0 10px 15px rgba(0,0,0,0.5);
+  transition: all 0.2s ease;
+}
 
-    .link {
-      display: flex;
-      align-items: center;
-      gap: 12px;
-      padding: 12px 18px;
-      border-radius: 12px;
-      text-decoration: none;
-      font-weight: 600;
-      color: #fff;
-      background: linear-gradient(180deg, #00e086, #00a05a);
-      transition: transform 0.2s, box-shadow 0.2s;
-      justify-content: center;
-    }
+.link:hover {
+  transform: translateY(-2px);
+  box-shadow: 6px 6px 15px rgba(0,0,0,0.5);
+}
 
-    .link:hover {
-      transform: translateY(-2px);
-      box-shadow: 0 6px 20px rgba(0,192,123,0.4);
-    }
+.link img {
+  width: 26px;
+  height: 26px;
+  object-fit: contain;
+}
 
-    .link img {
-      width: 22px;
-      height: 22px;
-    }
+.copy-card {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 6px;
+  padding: 14px 20px;
+  border-radius: 40px;
+  background: linear-gradient(145deg, #ffffff, #dcdcdc);
+  font-weight: 600;
+  font-size: 16px;
+  color: #000000;
+  cursor: pointer;
+  box-shadow: 0 4px 0 #999, 0 6px 10px rgba(0,0,0,0.5);
+  transition: all 0.2s ease;
+}
 
-    footer {
-      margin-top: 18px;
-      font-size: 12px;
-      color: #9aa4b2;
-    }
+.copy-card:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 6px 0 #999, 0 8px 12px rgba(0,0,0,0.5);
+}
 
-    @media (max-width: 420px) {
-      body { padding: 18px }
-      .card { padding: 20px }
-    }
-  </style>
+.copy-card svg {
+  width: 18px;
+  height: 18px;
+  fill: #000000;
+}
+</style>
 </head>
 <body>
-  <div class="card">
-    <img class="avatar" src="https://lh3.googleusercontent.com/a/ACg8ocLxPoUeywqAgw5zDnkfIVbUyk0xWaYdNPaPEKIET0fFpWoI66bC=s96-c" alt="avatar">
+<div class="card">
+  <img class="avatar" src="https://lh3.googleusercontent.com/a/ACg8ocLxPoUeywqAgw5zDnkfIVbUyk0xWaYdNPaPEKIET0fFpWoI66bC=s96-c" alt="avatar">
+  <h1>HOVA</h1>
+  <div class="links">
 
-    <h1>HOVA</h1>
+    <a class="link" href="https://t.me/+cURoYJlYd1JkOWJi" target="_blank">
+      <img src="https://upload.wikimedia.org/wikipedia/commons/8/82/Telegram_logo.svg">
+      Telegram
+    </a>
 
+    <a class="link" href="https://donatello.to/hova_65?g=na-kontent" target="_blank">
+      <img src="https://donatello.to/favicon.ico">
+      Donatello
+    </a>
 
-    <div class="links">
-      <a class="link" href="https://t.me/+cURoYJlYd1JkOWJi" target="_blank" rel="noopener noreferrer">
-        <img src="https://upload.wikimedia.org/wikipedia/commons/8/82/Telegram_logo.svg"/>
-        Telegram
-      </a>
+    <a class="link" href="https://www.instagram.com/_hova_65_/" target="_blank">
+      <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/a5/Instagram_icon.png/120px-Instagram_icon.png">
+      Instagram
+    </a>
 
-      <a class="link" href="https://donatello.to/hova_65?g=na-kontent" target="_blank" rel="noopener noreferrer">
-        <img src="https://donatello.to/favicon.ico"/>
-        Donatello
-      </a>
+    <a class="link" href="https://steamcommunity.com/profiles/76561199478822870/" target="_blank">
+      <img src="https://upload.wikimedia.org/wikipedia/commons/8/83/Steam_icon_logo.svg">
+      Steam
+    </a>
 
-      <a class="link" href="https://www.instagram.com/_hova_65_/" target="_blank" rel="noopener noreferrer">
-        <img src="https://upload.wikimedia.org/wikipedia/commons/e/e7/Instagram_logo_2016.svg"/>
-        Instagram
-      </a>
+    <a class="link" href="https://discord.gg/GrhKnBXv" target="_blank">
+      <img src="https://cdn.jsdelivr.net/gh/simple-icons/simple-icons/icons/discord.svg" style="width:26px;height:26px; filter: invert(22%) sepia(78%) saturate(3961%) hue-rotate(176deg) brightness(97%) contrast(91%);">
+      Discord
+    </a>
+
+    <a class="link" href="https://www.twitch.tv/hooovaaaaaa" target="_blank">
+      <img src="https://cdn.jsdelivr.net/gh/simple-icons/simple-icons/icons/twitch.svg" style="width:26px;height:26px; filter: invert(32%) sepia(82%) saturate(3941%) hue-rotate(269deg) brightness(95%) contrast(94%);">
+      Twitch
+    </a>
+    
+    <div class="copy-card" onclick="copyCard()">
+      <svg viewBox="0 0 24 24"><path d="M19 3H5c-1.1 0-2 .9-2 2v14h2V5h14V3zM16 7H8c-1.1 0-2 .9-2 2v12c0 1.1.9 2 2 2h8c1.1 0 2-.9 2-2V9c0-1.1-.9-2-2-2zm0 14H8V9h8v12z"/></svg>
+      Copy card
     </div>
+
   </div>
+</div>
+
+<script>
+function copyCard() {
+  const number = "5167 8032 8515 1424";
+  navigator.clipboard.writeText(number).then(() => {
+    alert("Карта скопирована!");
+  });
+}
+</script>
 </body>
 </html>
+
